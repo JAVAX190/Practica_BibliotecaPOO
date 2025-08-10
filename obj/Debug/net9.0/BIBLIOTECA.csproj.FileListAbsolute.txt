@@ -1,0 +1,4 @@
+C:\Users\javba\OneDrive\Documentos\Universidad Mariano Gálvez\UMG Cuarto Semestre Ciclo 2025\PROGRAMACIÓN II\Practica POO\BIBLIOTECA\obj\Debug\net9.0\BIBLIOTECA.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\javba\OneDrive\Documentos\Universidad Mariano Gálvez\UMG Cuarto Semestre Ciclo 2025\PROGRAMACIÓN II\Practica POO\BIBLIOTECA\obj\Debug\net9.0\BIBLIOTECA.AssemblyInfoInputs.cache
+C:\Users\javba\OneDrive\Documentos\Universidad Mariano Gálvez\UMG Cuarto Semestre Ciclo 2025\PROGRAMACIÓN II\Practica POO\BIBLIOTECA\obj\Debug\net9.0\BIBLIOTECA.AssemblyInfo.cs
+C:\Users\javba\OneDrive\Documentos\Universidad Mariano Gálvez\UMG Cuarto Semestre Ciclo 2025\PROGRAMACIÓN II\Practica POO\BIBLIOTECA\obj\Debug\net9.0\BIBLIOTECA.csproj.CoreCompileInputs.cache
